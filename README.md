@@ -1,3 +1,4 @@
+<img width="1870" height="1015" alt="proje " src="https://github.com/user-attachments/assets/6c2cb8f4-0334-4a71-9953-30eb75ad25cc" />
 # 📋 Görev Yöneticisi — Task Manager
 
 React + Tailwind CSS ile geliştirilmiş, LocalStorage destekli tam CRUD görev yöneticisi uygulaması.
