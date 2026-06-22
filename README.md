@@ -61,9 +61,8 @@ npm run build
 
 ## 🔗 Linkler
 
-- **GitHub:** [github.com/kullanici/task-manager](#)
-- **Canlı Demo:** [task-manager.netlify.app](#)
+- **GitHub:** [https://github.com/Berkayyc/Web_gelistirme_proje](#)
+- **Canlı Demo:** [https://starlit-snickerdoodle-bce8dd.netlify.app/](#)
 
 ---
 
-> Bu proje, Web Geliştirme eğitim programı kapsamında hazırlanmıştır.
