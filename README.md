@@ -62,7 +62,7 @@ npm run build
 ## 🔗 Linkler
 
 - **GitHub:** [https://github.com/Berkayyc/Web_gelistirme_proje](#)
-- **Canlı Demo:** [https://starlit-snickerdoodle-bce8dd.netlify.app/](#)
+- **Canlı Demo:** [https://starlit-snickerdoodle-bce8dd.netlify.app](#)
 
 ---
 
